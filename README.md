@@ -28,6 +28,14 @@ The project demonstrates how selected technical data protection controls can be 
 
 These are the results reported during my original MSc evaluation, not a new test of this portfolio copy.
 
+## Project Dashboard
+
+I created this dashboard using Google Looker Studio to present the results of my project in one place. It shows the number of records processed, data protection results, access control, detection accuracy and processing speed.
+
+![UK GDPR Compliance Evaluation Dashboard](compliance-dashboard.png.png)
+
+*Original Looker Studio dashboard from my MSc Data Science project at UWE Bristol.*
+
 ## How the system works
 
 A data pipeline is a system that automatically moves and processes data from one place to another. My pipeline worked in the following stages:
