@@ -1,0 +1,30 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+
+# Credentials
+.env
+.env.*
+credentials.json
+service-account*.json
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Java
+target/
+*.class
+
+# Temporary files
+*.swp
+*.tmp
+.DS_Store
+Thumbs.db
