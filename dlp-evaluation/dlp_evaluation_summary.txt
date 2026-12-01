@@ -1,0 +1,46 @@
+DLP CUSTOM DETECTOR EVALUATION
+Project: your-gcp-project-id
+Location: europe-west2
+
+NINO
+TP=5
+FP=0
+FN=0
+TN=5
+Precision=100.00%
+Recall=100.00%
+F1=100.00%
+
+PASSPORT
+TP=5
+FP=3
+FN=0
+TN=2
+Precision=62.50%
+Recall=100.00%
+F1=76.92%
+
+NHS NUMBER
+TP=5
+FP=2
+FN=0
+TN=3
+Precision=71.43%
+Recall=100.00%
+F1=83.33%
+
+OVERALL
+TP=15
+FP=5
+FN=0
+TN=10
+Precision=75.00%
+Recall=100.00%
+F1=85.71%
+
+Observed False Positives:
+PASS07 - 1234567890
+PASS08 - order number 555666777
+PASS09 - telephone reference 111222333
+NHS08  - reference number 555 666 7777
+NHS09  - telephone number 111 222 3333
